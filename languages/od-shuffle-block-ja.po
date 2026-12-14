@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: OD Shuffle Block 0.2.0\n"
+"Project-Id-Version: OD Shuffle Block 0.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/od-shuffle-block\n"
 "Last-Translator: Koji Kuno\n"
 "Language-Team: Japanese\n"
